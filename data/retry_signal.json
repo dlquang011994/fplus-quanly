@@ -1,7 +1,7 @@
 {
   "status": "need_data",
   "target_date": "2027-01-01",
-  "attempt": 4,
+  "attempt": 5,
   "db_latest": "2026-12-31",
   "so_updated_at": "2027-01-01 11:22:53",
   "weekly_so_required": false,
@@ -11,5 +11,5 @@
     "daily"
   ],
   "retry_mode": "daily",
-  "requested_at": "02/01/2027 05:24"
+  "requested_at": "02/01/2027 06:16"
 }
